@@ -549,4 +549,6 @@ bH.onclick=()=>{threats=!threats;bH.classList.toggle('on',threats);bH.textConten
 document.querySelectorAll('.kpi .n[data-n]').forEach(n=>{const to=+n.dataset.n;const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();const s=performance.now();const f=now=>{const k=Math.min(1,(now-s)/1200);n.textContent=n.dataset.p+Math.round(to*(1-Math.pow(1-k,3)))+n.dataset.s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(n)});
 }
 </script>
+<!-- Visitor stats (GoatCounter: no cookies, no personal data) -->
+<script data-goatcounter="https://jon2603.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
